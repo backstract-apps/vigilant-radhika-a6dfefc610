@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: vigilant-radhika-a6dfefc610-srv
+  namespace: apps-release
+spec:
+  selector:
+    app: vigilant-radhika-a6dfefc610
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
